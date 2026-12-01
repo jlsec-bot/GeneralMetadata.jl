@@ -82,7 +82,7 @@ registered = 2022-04-16T00:55:11.000Z
 
             ["9.4.0+0".artifact_metadata.sources.upstream]
             project = "repology.org/project/musl"
-            provenance = "heuristic"
+            provenance = "manual"
             version = "1.2.2"
         [["9.4.0+0".artifact_metadata.sources]]
         hash = "1929b94b402f5ff4d7d37a9fe88daa9cc55515a6134805c104d1794ae22a4181"
